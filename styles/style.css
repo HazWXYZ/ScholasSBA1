@@ -1,0 +1,62 @@
+/* External Styling */
+
+/* CSS Selector 1: Element Selector */
+h2 {
+    color: #007bff; /* Complementary color */
+}
+
+/* CSS Selector 2: Class Selector */
+.header-nav {
+    /* Flexbox is also defined in Internal Style, but we use it here too */
+    display: flex; 
+}
+
+/* CSS Selector 3: Descendant Selector */
+main section p {
+    line-height: 1.6;
+}
+
+/* CSS Selector 4: Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* CSS Selector 5: Attribute Selector (Used for form styling) */
+input[type="text"] {
+    border: 1px solid #ccc;
+    padding: 8px;
+    width: 250px;
+    margin-top: 5px;
+}
+
+/* CSS Animation 1: Simple Pulse */
+@keyframes pulse-color {
+    0% { background-color: #ffcc00; }
+    50% { background-color: #007bff; }
+    100% { background-color: #ffcc00; }
+}
+
+/* CSS Animation 2: Fade In */
+@keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Applying an animation */
+.header-nav {
+    animation: fade-in 2s; 
+}
+
+/* Table Styling */
+table {
+    width: 50%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    animation: pulse-color 5s infinite;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Photography - Home</title>
+    <link rel="stylesheet" href="./styles/style.css"> 
+
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f9f9;
+        }
+        .header-nav {
+            display: flex;
+            background-color: #007bff;
+            padding: 15px;
+            color: white;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header-nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-nav">
+        <h1>Md Photography(NOT DONE YET PLEASE WAIT TO GRADE)</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main style="padding: 20px;">
+        <section>
+            <h2>Welcome</h2>
+            <p>
+                We capture beautiful moments.
+                <strong>Scroll down for services and booking!</strong>
+            </p>
+
+            <img src="placeholder.gif" alt="Placeholder GIF" width="200" style="margin-top: 15px;">
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Service Pricing</h2>
+            <table>
+                <tr>
+                    <th>Service</th>
+                    <th>Price</th>
+                    <th>Details</th>
+                </tr>
+                <tr>
+                    <td>Portrait</td>
+                    <td>$100</td>
+                    <td>1 Hour Session</td>
+                </tr>
+                <tr>
+                    <td>Event</td>
+                    <td>$500</td>
+                    <td>3 Hour Session</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Book Now (Form 1)</h2>
+            <form>
+                <label for="client-name">Your Name:</label>
+                <input type="text" id="client-name" name="client-name" required>
+                
+                <br><br>
+
+                <label for="service-type">Choose Service:</label>
+                <select id="service-type" name="service-type">
+                    <option value="portrait">Portrait</option>
+                    <option value="event">Event</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <br><br>
+                <input type="submit" value="Submit Request" style="background-color: #007bff; color: white; padding: 10px; border: none; cursor: pointer;">
+            </form>
+        </section>
+        
+    </main>
+
+    <footer style="text-align: center; padding: 10px; background-color: #cccccc;">
+        &copy; 2025 Md Photography.
+    </footer>
+
+</body>
+</html>
