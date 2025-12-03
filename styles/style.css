@@ -1,27 +1,67 @@
-/* External Styling */
+/* I am going to add a lot of comments because they help me learn.
+I followed this tutorial for help with my navbar: https://www.youtube.com/watch?v=GSdKu16iKyc 
+color palette: https://coolors.co/palette/dad7cd-a3b18a-588157-3a5a40-344e41
 
-/* CSS Selector 1: Element Selector */
-h2 {
-    color: #007bff; /* Complementary color */
+*/
+
+@import url("https://fonts.googleapis.com/css2?family=Saira:wght@300;400;700&display=swap");
+/* imports font */
+
+body {
+    margin: 0;
+    font-family: "Saira", sans-serif;
 }
 
-/* CSS Selector 2: Class Selector */
-.header-nav {
-    /* Flexbox is also defined in Internal Style, but we use it here too */
-    display: flex; 
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#dad7cd;
+    color: #a3b18a;
+    padding: 15px 30px; 
+}
+/* padding order: top right bottom left */
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
 }
 
-/* CSS Selector 3: Descendant Selector */
+.nav-links a {
+    color: #606c38;
+    text-decoration: none;
+}
+.nav-links a:hover {
+    color: #283618;
+    text-decoration: underline;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #588157;
+}
+
+
+/* this was another attempt 
+
+h2 {color: #007bff; 
+}
+
+.header-nav {display: flex; 
+}
+
 main section p {
     line-height: 1.6;
 }
 
-/* CSS Selector 4: Universal Selector */
 * {
     box-sizing: border-box;
 }
 
-/* CSS Selector 5: Attribute Selector (Used for form styling) */
 input[type="text"] {
     border: 1px solid #ccc;
     padding: 8px;
@@ -29,25 +69,22 @@ input[type="text"] {
     margin-top: 5px;
 }
 
-/* CSS Animation 1: Simple Pulse */
 @keyframes pulse-color {
     0% { background-color: #ffcc00; }
     50% { background-color: #007bff; }
     100% { background-color: #ffcc00; }
 }
 
-/* CSS Animation 2: Fade In */
 @keyframes fade-in {
     from { opacity: 0; }
     to { opacity: 1; }
 }
 
-/* Applying an animation */
+
 .header-nav {
     animation: fade-in 2s; 
 }
 
-/* Table Styling */
 table {
     width: 50%;
     border-collapse: collapse;
@@ -59,4 +96,4 @@ th, td {
     border: 1px solid #ddd;
     padding: 8px;
     text-align: left;
-}
+} */
