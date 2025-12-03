@@ -6,6 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MD Photography - Home</title>
     <link rel="stylesheet" href="./styles/style.css">
+    <!-- internal styling -->
+     <style>
+        h4{ color:brown;}
+     </style>
 </head>
 
 <body>
@@ -23,13 +27,15 @@
 
     <main style="padding: 20px;">
         <section>
-            <p>
-                We capture beautiful moments.
-            </p>
+            <div>
+                <!-- inline styling -->
+                <h3 style="color:forestgreen">Welcome to MD Photography</h3>
+               <p>We capture <em>beautiful</em> moments.</p>
+            </div>
 
         </section>
 
-        <table border="1" style="width:100%; text-align: left; margin-top: 20px;">
+        <table>
             <tr>
                 <th>Service</th>
                 <th>Description</th>
@@ -61,7 +67,7 @@
 
 
         <div class="container">
-            <p>Have feedback for my website?</p>
+            <h4>Have feedback for my website?</h4>
             <form>
                 <label for="feedback">Your Feedback:</label><br>
                 <textarea id="feedback" name="feedback" rows="4" cols="50" required></textarea><br><br>
